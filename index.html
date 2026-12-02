@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amar WiFi — স্মার্ট ওয়াইফাই হটস্পট ও ইন্টারনেট প্যাকেজ</title>
+  <meta name="description" content="Amar WiFi — সহজ ভাউচার সিস্টেম, দ্রুতগতির ইন্টারনেট প্যাকেজ এবং স্মার্ট হটস্পট ম্যানেজমেন্ট।" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230ea5e9' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.55a11 11 0 0 1 14.08 0'/%3E%3Cpath d='M1.42 9a16 16 0 0 1 21.16 0'/%3E%3Cpath d='M8.53 16.11a6 6 0 0 1 6.95 0'/%3E%3Ccircle cx='12' cy='20' r='1.3' fill='%2310b981' stroke='none'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Amar WiFi Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+            <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+            <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+            <circle cx="12" cy="20" r="1.3" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="brand-text">Amar <strong>WiFi</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home">হোম</a>
+        <a href="#features">সুবিধাসমূহ</a>
+        <a href="#packages">প্যাকেজ</a>
+        <a href="#voucher-check">ভাউচার চেক</a>
+        <a href="#how-it-works">কীভাবে কাজ করে</a>
+        <a href="#faq">জিজ্ঞাসা</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#packages" class="btn btn-primary btn-sm">প্যাকেজ কিনুন</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="pulse-dot"></span>
+            দ্রুত, সাশ্রয়ী ও স্মার্ট হটস্পট জোন
+          </div>
+
+          <h1>সাশ্রয়ী মূল্যে নিরবচ্ছিন্ন ইন্টারনেট — <span class="gradient-text">Amar WiFi</span></h1>
+          <p class="hero-desc">
+            যেকোনো সময় বিকাশ বা নগদ দিয়ে প্যাকেজ কিনুন অথবা ভাউচার কোড দিয়ে সাথে সাথেই হাই-স্পিড ওয়াইফাইয়ে কানেক্ট হোন। হটস্পট মালিকদের জন্যও রয়েছে সহজ ক্লাউড প্যাকেজ।
+          </p>
+
+          <div class="hero-cta">
+            <a href="#packages" class="btn btn-primary btn-lg">ইন্টারনেট প্যাকেজ দেখুন</a>
+            <a href="#voucher-check" class="btn btn-outline btn-lg">ভাউচার যাচাই করুন</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>২৪/৭</strong>
+              <span>নিরবচ্ছিন্ন স্পিড</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>৳৫</strong>
+              <span>থেকে প্যাকেজ শুরু</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>১ সেকেন্ডে</strong>
+              <span>তাৎক্ষণিক কানেকশন</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Captive Portal Mockup -->
+        <div class="hero-portal-wrap">
+          <div class="phone-frame" aria-label="Amar WiFi লাইভ পোর্টাল ডেমো">
+            <div class="phone-notch"></div>
+            <div class="portal-card">
+              <div class="portal-header">
+                <div class="portal-logo">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                    <circle cx="12" cy="20" r="1.4" fill="currentColor" stroke="none" />
+                  </svg>
+                  <span>Amar WiFi Portal</span>
+                </div>
+                <span class="portal-status" id="portalStatusBadge">সংযোগের অপেক্ষায়</span>
+              </div>
+
+              <!-- Idle / Login State -->
+              <div class="portal-body" id="portalLoginView">
+                <p class="portal-subtitle">ডেমো টেস্ট করতে নিচে ভাউচার দিন (যেমন: <code>AMAR50</code>)</p>
+                <form id="portalDemoForm" class="portal-form">
+                  <label for="portalVoucherInput" class="sr-only">ভাউচার কোড</label>
+                  <input type="text" id="portalVoucherInput" placeholder="ভাউচার কোড লিখুন..." autocomplete="off" />
+                  <button type="submit" class="btn btn-primary btn-block">কানেক্ট করুন</button>
+                </form>
+                <div class="portal-feedback" id="portalFeedback"></div>
+
+                <div class="portal-divider"><span>অথবা</span></div>
+
+                <button type="button" class="btn btn-soft btn-block" id="freeTrialBtn">
+                  ⚡ ৫ মিনিট ফ্রি ওয়াইফাই ট্রায়াল
+                </button>
+
+                <div class="mini-packs">
+                  <button type="button" class="mini-pack" data-pack="দৈনিক প্যাক (১ দিন)" data-price="৳১৫">
+                    <span>১ দিন</span>
+                    <strong>৳১৫</strong>
+                  </button>
+                  <button type="button" class="mini-pack" data-pack="সাপ্তাহিক প্যাক (৭ দিন)" data-price="৳৫০">
+                    <span>৭ দিন</span>
+                    <strong>৳৫০</strong>
+                  </button>
+                  <button type="button" class="mini-pack" data-pack="মাসিক প্যাক (৩০ দিন)" data-price="৳১৫০">
+                    <span>৩০ দিন</span>
+                    <strong>৳১৫০</strong>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Connected State -->
+              <div class="portal-body hidden" id="portalConnectedView">
+                <div class="connected-ring">
+                  <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </div>
+                <h3 class="connected-title">ওয়াইফাই কানেক্ট হয়েছে!</h3>
+                <p class="connected-plan" id="connectedPlanLabel">প্যাকেজ: সাপ্তাহিক প্যাক</p>
+                <div class="connected-meta">
+                  <div>
+                    <small>স্পিড লিমিট</small>
+                    <strong id="connectedSpeedLabel">১৫ Mbps</strong>
+                  </div>
+                  <div>
+                    <small>সেশন মেয়াদ</small>
+                    <strong id="connectedTimeLabel">৭ দিন</strong>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-outline btn-block" id="disconnectDemoBtn">ডিসকানেক্ট (ডেমো রিসেট)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">কেন Amar WiFi?</span>
+          <h2>এক নজরে মূল সুবিধাসমূহ</h2>
+          <p>হটস্পট ইউজার এবং রাউটার মালিক—উভয়ের জন্যই সহজ, নিরাপদ ও আধুনিক ডিজাইন।</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <path d="M12 12h.01" />
+                <path d="M17 12h.01" />
+                <path d="M7 12h.01" />
+              </svg>
+            </div>
+            <h3>সহজ ভাউচার সিস্টেম</h3>
+            <p>১ ঘন্টা, ১ দিন, ৭ দিন বা ৩০ দিনের ভাউচার কোড দিয়ে মুহূর্তেই ইন্টারনেট অ্যাক্সেস চালু করা যায়।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3>স্মার্ট স্পিড কন্ট্রোল</h3>
+            <p>প্রতিটি প্যাকেজের জন্য নির্ধারিত ডাউনলোড ও আপলোড স্পিড থাকায় সবাই সমান ও স্থিতিশীল গতি পায়।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <line x1="2" y1="10" x2="22" y2="10" />
+              </svg>
+            </div>
+            <h3>বিকাশ ও নগদ সাপোর্ট</h3>
+            <p>কোনো ঝামেলা ছাড়াই মোবাইল ব্যাংকিং (bKash / Nagad) ও ক্যাশ ভাউচারের মাধ্যমে পেমেন্ট সুবিধা।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3>নিরাপদ কানেকশন</h3>
+            <p>ওয়ান-ডিভাইস বাইন্ডিং ও হটস্পট শেয়ারিং প্রোটেকশন ডিজাইন যাতে নেটওয়ার্ক সুরক্ষিত থাকে।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            <h3>মোবাইল ফ্রেন্ডলি পোর্টাল</h3>
+            <p>ফোন, ল্যাপটপ বা ট্যাবলেট—যেকোনো ডিভাইস থেকে ওয়াইফাই কানেক্ট করলেই সুন্দর পোর্টাল খুলে যায়।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h3>লাইভ মেয়াদ ও স্ট্যাটাস</h3>
+            <p>ভাউচার চেক অপশন থেকে যেকোনো সময় নিজের প্যাকেজের স্পিড ও অবশিষ্ট মেয়াদ দেখে নেওয়া যায়।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section section-alt" id="packages">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">প্যাকেজ সমূহ</span>
+          <h2>আপনার পছন্দের প্যাকেজ বেছে নিন</h2>
+          <p>সাধারণ ওয়াইফাই ইউজার এবং হটস্পট মালিক—সবার জন্য সাশ্রয়ী প্যাকেজ।</p>
+
+          <div class="tabs" role="tablist" aria-label="প্যাকেজ ক্যাটাগরি">
+            <button class="tab-btn active" role="tab" aria-selected="true" data-tab="user-packages">ওয়াইফাই ইন্টারনেট প্যাকেজ</button>
+            <button class="tab-btn" role="tab" aria-selected="false" data-tab="owner-plans">হটস্পট মালিক প্ল্যান</button>
+          </div>
+        </div>
+
+        <!-- Tab 1: WiFi User Packages -->
+        <div class="tab-panel active" id="user-packages">
+          <div class="pricing-grid pricing-grid-4">
+            <article class="price-card">
+              <div class="price-top">
+                <span class="plan-badge">দ্রুত প্রয়োজনে</span>
+                <h3>ঘণ্টা প্যাক</h3>
+                <div class="price-amount">৳৫ <span>/ ১ ঘণ্টা</span></div>
+              </div>
+              <ul class="plan-features">
+                <li>✓ স্পিড: ৫ Mbps</li>
+                <li>✓ আনলিমিটেড ডেটা</li>
+                <li>✓ ১টি ডিভাইস সাপোর্ট</li>
+                <li>✓ তাৎক্ষণিক অ্যাক্টিভেশন</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-block buy-btn" data-package="ঘণ্টা প্যাক (১ ঘণ্টা)" data-price="৳৫" data-speed="৫ Mbps" data-duration="১ ঘণ্টা">
+                প্যাকেজ কিনুন
+              </button>
+            </article>
+
+            <article class="price-card featured">
+              <div class="popular-ribbon">সবচেয়ে জনপ্রিয়</div>
+              <div class="price-top">
+                <span class="plan-badge">দৈনিক ব্যবহার</span>
+                <h3>দৈনিক প্যাক</h3>
+                <div class="price-amount">৳১৫ <span>/ ১ দিন</span></div>
+              </div>
+              <ul class="plan-features">
+                <li>✓ স্পিড: ১০ Mbps</li>
+                <li>✓ আনলিমিটেড ডেটা (২৪ ঘণ্টা)</li>
+                <li>✓ HD ভিডিও ও ক্লাস উপযোগী</li>
+                <li>✓ ১টি ডিভাইস সাপোর্ট</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-block buy-btn" data-package="দৈনিক প্যাক (১ দিন)" data-price="৳১৫" data-speed="১০ Mbps" data-duration="২৪ ঘণ্টা">
+                প্যাকেজ কিনুন
+              </button>
+            </article>
+
+            <article class="price-card">
+              <div class="price-top">
+                <span class="plan-badge">সাশ্রয়ী</span>
+                <h3>সাপ্তাহিক প্যাক</h3>
+                <div class="price-amount">৳৫০ <span>/ ৭ দিন</span></div>
+              </div>
+              <ul class="plan-features">
+                <li>✓ স্পিড: ১৫ Mbps</li>
+                <li>✓ আনলিমিটেড ডেটা (৭ দিন)</li>
+                <li>✓ গেমিং ও স্ট্রিমিং বান্ধব</li>
+                <li>✓ ১টি ডিভাইস সাপোর্ট</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-block buy-btn" data-package="সাপ্তাহিক প্যাক (৭ দিন)" data-price="৳৫০" data-speed="১৫ Mbps" data-duration="৭ দিন">
+                প্যাকেজ কিনুন
+              </button>
+            </article>
+
+            <article class="price-card">
+              <div class="price-top">
+                <span class="plan-badge">সেরা ভ্যালু</span>
+                <h3>মাসিক প্যাক</h3>
+                <div class="price-amount">৳১৫০ <span>/ ৩০ দিন</span></div>
+              </div>
+              <ul class="plan-features">
+                <li>✓ স্পিড: ২০ Mbps</li>
+                <li>✓ আনলিমিটেড ডেটা (৩০ দিন)</li>
+                <li>✓ প্রায়োরিটি সাপোর্ট</li>
+                <li>✓ ২টি ডিভাইস সাপোর্ট</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-block buy-btn" data-package="মাসিক প্যাক (৩০ দিন)" data-price="৳১৫০" data-speed="২০ Mbps" data-duration="৩০ দিন">
+                প্যাকেজ কিনুন
+              </button>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: Hotspot Owner Plans -->
+        <div class="tab-panel" id="owner-plans">
+          <div class="pricing-grid pricing-grid-3">
+            <article class="price-card">
+              <div class="price-top">
+                <span class="plan-badge">শুরু করার জন্য</span>
+                <h3>ফ্রি স্টার্টার</h3>
+                <div class="price-amount">৳০ <span>/ আজীবন</span></div>
+              </div>
+              <ul class="plan-features">
+                <li>✓ মাসে ১০টি ফ্রি ভাউচার</li>
+                <li>✓ ১টি OpenWrt রাউটার সাপোর্ট</li>
+                <li>✓ বেসিক ক্যাপটিভ পোর্টাল</li>
+                <li>✓ স্পিড লিমিট সেটিংস</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-block buy-btn" data-package="ফ্রি স্টার্টার প্ল্যান" data-price="৳০" data-speed="কাস্টম" data-duration="আজীবন">
+                শুরু করুন
+              </button>
+            </article>
+
+            <article class="price-card featured">
+              <div class="popular-ribbon">সেরা চয়েস</div>
+              <div class="price-top">
+                <span class="plan-badge">OpenWrt এলিট</span>
+                <h3>স্ট্যান্ডার্ড প্রো</h3>
+                <div class="price-amount">৳৪৯৯ <span>/ এককালীন</span></div>
+              </div>
+              <ul class="plan-features">
+                <li>✓ আনলিমিটেড ভাউচার তৈরি</li>
+                <li>✓ বিজ্ঞাপনমুক্ত ব্র্যান্ডেড পোর্টাল</li>
+                <li>✓ বিকাশ ও নগদ পেমেন্ট সাপোর্ট</li>
+                <li>✓ লাইভ ইউজার ও আয় ড্যাশবোর্ড</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-block buy-btn" data-package="স্ট্যান্ডার্ড প্রো প্ল্যান" data-price="৳৪৯৯" data-speed="কাস্টম" data-duration="এককালীন">
+                প্ল্যান নিন
+              </button>
+            </article>
+
+            <article class="price-card">
+              <div class="price-top">
+                <span class="plan-badge">MikroTik ও ISP</span>
+                <h3>বিজনেস এলিট</h3>
+                <div class="price-amount">৳৯৯৯ <span>/ এককালীন</span></div>
+              </div>
+              <ul class="plan-features">
+                <li>✓ OpenWrt + MikroTik সাপোর্ট</li>
+                <li>✓ মাল্টি-রাউটার ক্লাউড কন্ট্রোল</li>
+                <li>✓ অ্যান্টি-টেদারিং প্রোটেকশন</li>
+                <li>✓ ২৪/৭ প্রায়োরিটি সাপোর্ট</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-block buy-btn" data-package="বিজনেস এলিট প্ল্যান" data-price="৳৯৯৯" data-speed="কাস্টম" data-duration="এককালীন">
+                প্ল্যান নিন
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voucher Checker Demo -->
+    <section class="section" id="voucher-check">
+      <div class="container">
+        <div class="voucher-box">
+          <div class="voucher-info">
+            <span class="section-tag">ভাউচার স্ট্যাটাস</span>
+            <h2>আপনার ভাউচার কোড যাচাই করুন</h2>
+            <p>
+              কেনা ভাউচারের মেয়াদ ও স্পিড জানতে নিচে কোডটি লিখুন। ডেমো হিসেবে
+              <button type="button" class="sample-chip" data-code="AMAR50">AMAR50</button>,
+              <button type="button" class="sample-chip" data-code="WIFI24">WIFI24</button> অথবা
+              <button type="button" class="sample-chip" data-code="VIP30">VIP30</button>
+              ট্রাই করে দেখতে পারেন।
+            </p>
+          </div>
+
+          <div class="voucher-tool">
+            <form id="voucherCheckForm" class="voucher-form">
+              <label for="voucherCheckInput" class="sr-only">ভাউচার কোড লিখুন</label>
+              <input type="text" id="voucherCheckInput" placeholder="যেমন: AMAR50" required />
+              <button type="submit" class="btn btn-primary">চেক করুন</button>
+            </form>
+            <div class="voucher-result hidden" id="voucherResult"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">সহজ ব্যবহার</span>
+          <h2>মাত্র ৩ ধাপে কানেক্ট হোন</h2>
+          <p>কোনো জটিল সেটিংস ছাড়াই যেকোনো ফোন থেকে ইন্টারনেট ব্যবহার করুন।</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">০১</div>
+            <h3>ওয়াইফাইয়ে কানেক্ট করুন</h3>
+            <p>আপনার ফোনের WiFi অন করে <strong>Amar WiFi</strong> নেটওয়ার্কে কানেক্ট করুন।</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">০২</div>
+            <h3>প্যাকেজ বা ভাউচার দিন</h3>
+            <p>অটোমেটিক ওপেন হওয়া পোর্টালে ভাউচার কোড দিন অথবা বিকাশ/নগদে পছন্দের প্যাকেজ কিনুন।</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">০৩</div>
+            <h3>হাই-স্পিড ইন্টারনেট উপভোগ করুন</h3>
+            <p>পেমেন্ট বা কোড যাচাই হওয়া মাত্রই নির্ধারিত স্পিডে ইন্টারনেট চালু হয়ে যাবে।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <span class="section-tag">সাধারণ জিজ্ঞাসা</span>
+          <h2>প্রায়শই জানতে চাওয়া প্রশ্ন</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>ভাউচার কোড কোথায় পাবো?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>আপনি সরাসরি এই ওয়েবসাইটের প্যাকেজ সেকশন থেকে অনলাইন পেমেন্টের মাধ্যমে ভাউচার নিতে পারেন অথবা কাছাকাছি Amar WiFi এজেন্ট/দোকান থেকে প্রিন্টেড কার্ড সংগ্রহ করতে পারেন।</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>একটি ভাউচার কি একাধিক ফোনে ব্যবহার করা যাবে?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>সাধারণ প্যাকেজগুলো ১টি ডিভাইসের জন্য তৈরি। তবে মাসিক প্যাক (৳১৫০) এ ২টি ডিভাইস পর্যন্ত ব্যবহারের সুবিধা রয়েছে।</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>আমি কি আমার নিজের রাউটারে এই সিস্টেম চালাতে পারবো?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>হ্যাঁ! আপনার কাছে OpenWrt সাপোর্টেড রাউটার বা MikroTik রাউটার থাকলে আমাদের হটস্পট মালিক প্ল্যান নিয়ে আপনার এলাকায় ওয়াইফাই জোন চালু করতে পারবেন।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+              <circle cx="12" cy="20" r="1.3" fill="currentColor" stroke="none" />
+            </svg>
+          </span>
+          <span class="brand-text">Amar <strong>WiFi</strong></span>
+        </a>
+        <p class="footer-desc">সাশ্রয়ী ও স্মার্ট ওয়াইফাই হটস্পট সলিউশন। দ্রুতগতির ইন্টারনেট সবার হাতের নাগালে।</p>
+      </div>
+
+      <div>
+        <h4>দ্রুত লিংক</h4>
+        <ul>
+          <li><a href="#features">সুবিধাসমূহ</a></li>
+          <li><a href="#packages">প্যাকেজ সমূহ</a></li>
+          <li><a href="#voucher-check">ভাউচার চেক</a></li>
+          <li><a href="#how-it-works">কীভাবে কাজ করে</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>যোগাযোগ</h4>
+        <ul>
+          <li>হেল্পলাইন: +880 1700-000000</li>
+          <li>ইমেইল: support@amarwifi.example</li>
+          <li>সময়: প্রতিদিন ২৪ ঘণ্টা সাপোর্ট</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© ২০২৬ Amar WiFi — সর্বস্বত্ব সংরক্ষিত। (ডিজাইন প্রিভিউ)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Package Purchase Demo Modal -->
+  <div class="modal-backdrop hidden" id="buyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="বন্ধ করুন">✕</button>
+
+      <div id="modalStepSelect">
+        <span class="section-tag">প্যাকেজ অর্ডার (ডেমো)</span>
+        <h3 id="modalTitle">প্যাকেজ বিস্তারিত</h3>
+        <div class="modal-summary">
+          <div class="summary-row"><span>প্যাকেজ:</span><strong id="modalPackageName">-</strong></div>
+          <div class="summary-row"><span>স্পিড:</span><strong id="modalPackageSpeed">-</strong></div>
+          <div class="summary-row"><span>মেয়াদ:</span><strong id="modalPackageDuration">-</strong></div>
+          <div class="summary-row total"><span>মূল্য:</span><strong id="modalPackagePrice">-</strong></div>
+        </div>
+
+        <label class="modal-label">পেমেন্ট মেথড বেছে নিন:</label>
+        <div class="payment-options">
+          <button type="button" class="pay-option active" data-method="bKash">bKash</button>
+          <button type="button" class="pay-option" data-method="Nagad">Nagad</button>
+          <button type="button" class="pay-option" data-method="Card">Card</button>
+        </div>
+
+        <label for="modalPhoneInput" class="sr-only">মোবাইল নম্বর</label>
+        <input type="tel" id="modalPhoneInput" class="modal-input" placeholder="আপনার মোবাইল নম্বর (যেমন: 017XXXXXXXX)" />
+        <button type="button" class="btn btn-primary btn-block" id="confirmDemoOrderBtn">পেমেন্ট কনফার্ম করুন (ডেমো)</button>
+      </div>
+
+      <div id="modalStepSuccess" class="hidden modal-success">
+        <div class="connected-ring">✓</div>
+        <h3>অর্ডার সম্পন্ন হয়েছে! (ডেমো)</h3>
+        <p>আপনার ভাউচার কোড তৈরি হয়েছে। ক্যাপটিভ পোর্টালে এই কোডটি ব্যবহার করুন:</p>
+        <div class="generated-code" id="generatedVoucherCode">AMAR-8492</div>
+        <button type="button" class="btn btn-outline btn-block" id="copyVoucherBtn">কোড কপি করুন</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
